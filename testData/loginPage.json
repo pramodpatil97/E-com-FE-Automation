@@ -1,0 +1,7 @@
+{
+ "url" : "https://rahulshettyacademy.com/client/#/auth/login",
+ "email":"pramod@gmail.com",
+ "pass" : "pramod",
+ "errorMsg" :"Incorrect email or password",
+ "InvalidPassword" : "pramodfg"
+}
